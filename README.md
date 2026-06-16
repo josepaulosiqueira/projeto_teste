@@ -5,7 +5,6 @@
 ![imagem](imagens/diabetes.jpg)
 
 ```
-├── .env               <- Arquivo de variáveis de ambiente (não versionar)
 ├── .gitignore         <- Arquivos e diretórios a serem ignorados pelo Git
 ├── ambiente.yml       <- O arquivo de requisitos para reproduzir o ambiente de análise
 ├── LICENSE            <- Licença de código aberto (MIT)
@@ -21,7 +20,7 @@
 |      │
 |      ├── __init__.py  <- Torna um módulo Python
 |      ├── config.py    <- Configurações básicas do projeto
-|      └── Estatistica.py  <- Funções para este projeto
+|      └── Estatistica.py  <- Funções criadas para este projeto
 |
 ├── referencias        <- Dicionários de dados
 |
