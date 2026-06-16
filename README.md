@@ -43,7 +43,7 @@
       ```bash
       conda env export > ambiente.yml
       ```
-[clique aqui](referencias/01_dicionarios_de_dados.md)
+[clique aqui](referencias/01_dicionario_de_dados.md)
 
 
 
