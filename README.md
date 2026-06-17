@@ -24,24 +24,23 @@
 |
 ├── referencias        <- Dicionários de dados
 |
-├── relatorios         <- Análises geradas em HTML, PDF, LaTeX, etc.
 │   └── imagens        <- Gráficos e figuras gerados para serem usados em relatórios
 ```
 
 ## Configuração do ambiente
 
-1. Faça o clone do repositório que será criado a partir deste modelo.
+1. Faça o clone do repositório.
 
     ```bash
-    git clone ENDERECO_DO_REPOSITORIO
+    git clone git@github.com:josepaulosiqueira/projeto_teste.git
     ```
 
-2. Crie um ambiente virtual para o seu projeto utilizando o gerenciador de ambientes de sua preferência.
+2. Crie um ambiente virtual para o seu projeto utilizando o conda.
 
     a. Caso esteja utilizando o `conda`, exporte as dependências do ambiente para o arquivo `ambiente.yml`:
 
       ```bash
-      conda env export > ambiente.yml
+      conda env create -f ambiente.yml --name estatistica
       ```
 [clique aqui](referencias/01_dicionario_de_dados.md)
 
